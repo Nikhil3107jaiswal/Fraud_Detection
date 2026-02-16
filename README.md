@@ -1,8 +1,3 @@
-Here is your **professional, recruiter-ready GitHub README.md** for the Fraud Detection Project 👇
-You can directly copy and paste this into your repository.
-
----
-
 # 💳 Financial Fraud Detection using Machine Learning
 
 ## 📌 Project Overview
